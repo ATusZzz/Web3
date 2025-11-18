@@ -119,3 +119,6 @@ select {
     display: inline-block; /* Đảm bảo select box chiếm chiều rộng của nó */
     margin-top: 5px; /* Khoảng cách với dòng "Please contact me by:" */
 }
+img {
+    width : 200px;
+}
